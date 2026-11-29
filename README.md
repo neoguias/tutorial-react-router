@@ -1,8 +1,24 @@
 # Tutorial React Router
 
-En este tutorial aprenderás a usar React Router para crear una aplicación SPA "Single Page Application". React no incorpora un router por defecto que permita modificar dinámicamente las rutas del navegador, pero podemos obtener esta funcionalidad mediante la librería `react-router-dom`.
+Aplicación de ejemplo del tutorial [Cómo crear una aplicación SPA usando React Router](https://www.neoguias.com/tutorial-react-router/). Usa React 19, React Router 8 y Vite, con dos páginas: una de inicio y otra que muestra los datos de un usuario de GitHub a partir de la ruta `/:nombre`.
 
-### [Tutorial](https://www.neoguias.com/tutorial-react-router/)
+## Uso
+
+Necesitas Node.js 22 o superior.
+
+```bash
+npm install
+npm run dev
+```
+
+La aplicación se abre en `http://localhost:5173`.
+
+## Comandos
+
+- `npm run dev`: servidor de desarrollo.
+- `npm run build`: genera la versión de producción en `dist`.
+- `npm run preview`: sirve la versión de producción.
+- `npm test`: ejecuta las pruebas con Vitest, que navegan por la aplicación con `MemoryRouter`.
 
 ## Autor
 
